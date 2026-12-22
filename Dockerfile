@@ -1,7 +1,7 @@
 # Assets are built HERE rather than committed: public/build is gitignored, so an
 # image built from a git export would ship no Vite manifest and every page that
 # uses @vite would fail outright.
-FROM node:24-alpine AS assets
+FROM node:26-alpine AS assets
 
 WORKDIR /app
 
